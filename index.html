@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#05070f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Crime City">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>CRIME CITY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="labels"></div>
+<div id="hud" class="hidden">
+  <div id="topright">
+    <div id="clock"></div>
+    <div id="money"></div>
+    <div id="stars"></div>
+    <div class="bar hp"><i id="hpbar"></i></div>
+    <div class="bar ar"><i id="arbar"></i></div>
+    <div id="level"></div>
+    <div class="bar xp"><i id="xpbar"></i></div>
+    <div id="weapon"></div>
+  </div>
+  <div id="mapwrap"><canvas id="minimap" width="220" height="220"></canvas><div id="district"></div></div>
+  <div id="objective"></div>
+  <div id="speedo"></div>
+  <div id="prompt"></div>
+  <div id="toasts"></div>
+  <div id="crosshair">+</div>
+  <div id="progress"><i></i></div>
+  <div id="fps"></div>
+</div>
+<div id="flash"></div>
+<div id="banner"></div>
+<div id="screen" class="hidden"></div>
+<div id="rotate"><div>&#128241;<br>Telefonni gorizontal (yotiq) holatga buring</div></div>
+<div id="loading"><div>CRIME CITY<small>Shahar yaratilmoqda&hellip;</small></div></div>
+
+<script src="math.js"></script>
+<script src="input.js"></script>
+<script src="textures.js"></script>
+<script src="mesh.js"></script>
+<script src="renderer.js"></script>
+<script src="data.js"></script>
+<script src="audio.js"></script>
+<script src="interiors.js"></script>
+<script src="coast.js"></script>
+<script src="world.js"></script>
+<script src="people.js"></script>
+<script src="player.js"></script>
+<script src="vehicle.js"></script>
+<script src="npc.js"></script>
+<script src="police.js"></script>
+<script src="economy.js"></script>
+<script src="missions.js"></script>
+<script src="save.js"></script>
+<script src="net.js"></script>
+<script src="craft.js"></script>
+<script src="birds.js"></script>
+<script src="social.js"></script>
+<script src="wild.js"></script>
+<script src="jobs.js"></script>
+<script src="pc.js"></script>
+<script src="rules.js"></script>
+<script src="life.js"></script>
+<script src="touch.js"></script>
+<script src="ui.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
